@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - SilverGlow</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .admin-layout {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2rem;
+    }
+
+    .sidebar-links {
+      margin-top: 3rem;
+    }
+
+    .sidebar-links li {
+      margin-bottom: 1.5rem;
+    }
+
+    .sidebar-links a {
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sidebar-links a:hover,
+    .sidebar-links a.active {
+      color: white;
+    }
+
+    .admin-content {
+      flex: 1;
+      padding: 3rem;
+      background-color: var(--secondary-color);
+    }
+
+    .admin-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      margin-bottom: 2rem;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+
+    .action-btn {
+      padding: 0.3rem 0.8rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      color: white;
+      font-size: 0.8rem;
+    }
+
+    .btn-edit {
+      background-color: #3498db;
+    }
+
+    .btn-delete {
+      background-color: #e74c3c;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="admin-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo" style="color: white; font-size: 1.5rem;">Silver<span
+          style="color:var(--accent-dark)">Glow</span></div>
+      <p style="font-size: 0.8rem; color: var(--accent-color);">Admin Panel</p>
+
+      <ul class="sidebar-links">
+        <li><a href="#" class="active"><i class="fas fa-box"></i> Products</a></li>
+        <li><a href="#"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+        <li><a href="#"><i class="fas fa-users"></i> Users</a></li>
+        <li><a href="index.html" style="margin-top: 3rem;"><i class="fas fa-sign-out-alt"></i> Back to Store</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-content">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <h2>Manage Products</h2>
+        <button class="btn btn-primary"><i class="fas fa-plus"></i> Add New Product</button>
+      </div>
+
+      <div class="admin-card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Image</th>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><img
+                  src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=100&auto=format&fit=crop"
+                  width="50" style="border-radius: 4px;"></td>
+              <td>Classic Silver Hoop Earrings</td>
+              <td>Earrings</td>
+              <td>$45.00</td>
+              <td>
+                <button class="action-btn btn-edit"><i class="fas fa-edit"></i></button>
+                <button class="action-btn btn-delete"><i class="fas fa-trash"></i></button>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><img
+                  src="https://images.unsplash.com/photo-1605100804763-247f66156eb4?q=80&w=100&auto=format&fit=crop"
+                  width="50" style="border-radius: 4px;"></td>
+              <td>Eternity Diamond Silver Ring</td>
+              <td>Rings</td>
+              <td>$120.00</td>
+              <td>
+                <button class="action-btn btn-edit"><i class="fas fa-edit"></i></button>
+                <button class="action-btn btn-delete"><i class="fas fa-trash"></i></button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+</body>
+
+</html>
